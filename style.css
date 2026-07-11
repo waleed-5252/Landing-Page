@@ -64,8 +64,8 @@ li>a.active{
 /* hero section start */
 
 #hero{
-    width: 98vw;
-    height: 70vh;
+    width:100vw;
+    height: 100vh;
     background-image: url(./Images/WhatsApp\ Image\ 2026-07-03\ at\ 3.57.41\ AM.jpeg);
     display: flex;
     flex-direction:column;
